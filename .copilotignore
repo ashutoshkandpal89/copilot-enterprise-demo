@@ -1,0 +1,34 @@
+# =============================================================
+# .copilotignore — GitHub Copilot Content Exclusion Config
+# =============================================================
+# Files matching these patterns will NOT be included in
+# Copilot's context window. Copilot cannot "see" these files.
+#
+# TRAINER NOTE: Show this file to audience. Explain:
+#   - This is your first line of defence for IP & secrets
+#   - Works like .gitignore syntax
+#   - Can be set at repo OR organisation level
+#   - Enterprise: configure via GitHub Org Settings → Copilot
+# =============================================================
+
+# Secrets & credentials (ALWAYS exclude these)
+**/.env
+**/.env.*
+**/secrets/
+**/credentials/
+**/*_secret*
+**/*_key*
+**/config/production.*
+
+# Proprietary business logic (customise per org)
+**/pricing_engine/
+**/risk_models/
+**/proprietary_algorithms/
+
+# PII / regulated data
+**/patient_data/
+**/pii/
+**/financial_records/
+
+# DEMO FOLDER — excluded on purpose to show governance
+**/demo_secrets/
